@@ -1,0 +1,230 @@
+{
+  "name": "New Rem Theme (Venus)",
+  "description": "Newer Rem theme adapted for Venus Patches (Morphe) on Android Discord \u2014 dark slate-navy and sky-blue accents",
+  "authors": [
+    {
+      "name": "The Sheriff6",
+      "id": "0"
+    }
+  ],
+  "semanticColors": {
+    "HEADER_PRIMARY": [
+      "#FFFFFF"
+    ],
+    "HEADER_SECONDARY": [
+      "#D4E4F2"
+    ],
+    "TEXT_NORMAL": [
+      "#FFFFFF"
+    ],
+    "TEXT_MUTED": [
+      "#A8C2D9"
+    ],
+    "TEXT_LINK": [
+      "#94CEE6"
+    ],
+    "TEXT_DANGER": [
+      "#F42626"
+    ],
+    "TEXT_POSITIVE": [
+      "#3DD828"
+    ],
+    "TEXT_WARNING": [
+      "#FFDB4D"
+    ],
+    "TEXT_BRAND": [
+      "#94CEE6"
+    ],
+    "INTERACTIVE_NORMAL": [
+      "#FFFFFF"
+    ],
+    "INTERACTIVE_HOVER": [
+      "#94CEE6"
+    ],
+    "INTERACTIVE_ACTIVE": [
+      "#FFFFFF"
+    ],
+    "INTERACTIVE_MUTED": [
+      "#5D7C99"
+    ],
+    "BACKGROUND_PRIMARY": [
+      "#0d162426"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#0d16248C"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "#0d1624AD"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#0d1624BA"
+    ],
+    "BACKGROUND_ACCENT": [
+      "#2b4c6b"
+    ],
+    "BACKGROUND_FLOATING": [
+      "#0d1624D9"
+    ],
+    "BACKGROUND_MOBILE_PRIMARY": [
+      "#0d162426"
+    ],
+    "BACKGROUND_MOBILE_SECONDARY": [
+      "#0d16248C"
+    ],
+    "BACKGROUND_NESTED_FLOATING": [
+      "#0d1624CC"
+    ],
+    "BACKGROUND_MESSAGE_HOVER": [
+      "#2b4c6b40"
+    ],
+    "BACKGROUND_MODIFIER_HOVER": [
+      "#61A5D82E"
+    ],
+    "BACKGROUND_MODIFIER_ACTIVE": [
+      "#61A5D852"
+    ],
+    "BACKGROUND_MODIFIER_SELECTED": [
+      "#61A5D86B"
+    ],
+    "BACKGROUND_MODIFIER_ACCENT": [
+      "#2b4c6b73"
+    ],
+    "BACKGROUND_MENTIONED": [
+      "#61A5D840"
+    ],
+    "BACKGROUND_MENTIONED_HOVER": [
+      "#61A5D85C"
+    ],
+    "CHAT_BACKGROUND": [
+      "#0a121e1F"
+    ],
+    "CHANNELTEXTAREA_BACKGROUND": [
+      "#0d162499"
+    ],
+    "CHANNELS_DEFAULT": [
+      "#D4E4F2"
+    ],
+    "CHANNEL_ICON": [
+      "#FFFFFF"
+    ],
+    "CARD_PRIMARY_BG": [
+      "#0d16248C"
+    ],
+    "CARD_SECONDARY_BG": [
+      "#0d1624AD"
+    ],
+    "BG_BASE_PRIMARY": [
+      "#0d162426"
+    ],
+    "BG_BASE_SECONDARY": [
+      "#0d16248C"
+    ],
+    "BG_BASE_TERTIARY": [
+      "#0d1624BA"
+    ],
+    "BG_MOD_FAINT": [
+      "#2b4c6b33"
+    ],
+    "BG_MOD_SUBTLE": [
+      "#2b4c6b55"
+    ],
+    "BG_MOD_STRONG": [
+      "#2b4c6b88"
+    ],
+    "BG_SURFACE_RAISED": [
+      "#0d16249E"
+    ],
+    "BG_SURFACE_OVERLAY": [
+      "#0d1624C7"
+    ],
+    "KEYBOARD": [
+      "#0d1624"
+    ],
+    "SPOILER_HIDDEN_BACKGROUND": [
+      "#2b4c6b"
+    ],
+    "SPOILER_REVEALED_BACKGROUND": [
+      "#0d162499"
+    ],
+    "SCROLLBAR_THIN_THUMB": [
+      "#61A5D8"
+    ],
+    "SCROLLBAR_THIN_TRACK": [
+      "transparent"
+    ],
+    "SCROLLBAR_AUTO_THUMB": [
+      "#61A5D8"
+    ],
+    "SCROLLBAR_AUTO_TRACK": [
+      "transparent"
+    ],
+    "EMBED_BACKGROUND": [
+      "#0d16248C"
+    ],
+    "REDESIGN_ACTIVITY_CARD_BACKGROUND": [
+      "#0d1624AD"
+    ],
+    "REDESIGN_BUTTON_PRIMARY_BACKGROUND": [
+      "#61A5D8"
+    ],
+    "REDESIGN_BUTTON_SECONDARY_BACKGROUND": [
+      "#2b4c6bB8"
+    ],
+    "REDESIGN_CHANNEL_CATEGORY_NAME_TEXT": [
+      "#94CEE6"
+    ],
+    "REDESIGN_CHAT_INPUT_BACKGROUND": [
+      "#0d162499"
+    ]
+  },
+  "rawColors": {
+    "PRIMARY_100": "#FFFFFF",
+    "PRIMARY_200": "#D4E4F2",
+    "PRIMARY_300": "#A8C2D9",
+    "PRIMARY_330": "#94CEE6",
+    "PRIMARY_360": "#D4E4F2",
+    "PRIMARY_400": "#76AAD9",
+    "PRIMARY_500": "#2b4c6b",
+    "PRIMARY_530": "#223d57",
+    "PRIMARY_560": "#1b3147",
+    "PRIMARY_600": "#0d1624",
+    "PRIMARY_630": "#122036",
+    "PRIMARY_660": "#0f1b2e",
+    "PRIMARY_700": "#0a121e",
+    "PRIMARY_800": "#080f1a",
+    "PRIMARY_900": "#060b14",
+    "PLUM_1": "#FFFFFF",
+    "PLUM_3": "#D4E4F2",
+    "PLUM_4": "#D4E4F2",
+    "PLUM_6": "#A8C2D9",
+    "PLUM_10": "#76AAD9",
+    "PLUM_15": "#2b4c6b",
+    "PLUM_16": "#182b42",
+    "PLUM_17": "#122036",
+    "PLUM_18": "#0d1624",
+    "PLUM_20": "#0a121e",
+    "PLUM_22": "#080f1a",
+    "PLUM_24": "#060b14",
+    "BRAND_260": "#94CEE6",
+    "BRAND_300": "#94CEE6",
+    "BRAND_360": "#76AAD9",
+    "BRAND_400": "#76AAD9",
+    "BRAND_500": "#61A5D8",
+    "BRAND_560": "#76AAD9",
+    "BRAND_600": "#4d8ec2",
+    "WHITE_500": "#FFFFFF",
+    "GREEN_360": "#00AD89",
+    "GREEN_400": "#3DD828",
+    "YELLOW_300": "#FFDB4D",
+    "RED_400": "#F42626",
+    "RED_500": "#B02121",
+    "GUILD_BOOSTING_PINK": "#FF2EB9"
+  },
+  "background": {
+    "blur": 0,
+    "url": "https://github.com/TrashSoloDev/MycustomRemTheme/blob/main/Rem_Yawning4k.png?raw=true",
+    "alpha": 0.9,
+    "color": "#0d1624"
+  },
+  "spec": 2
+}
